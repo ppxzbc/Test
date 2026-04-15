@@ -2,7 +2,7 @@ import os
 import re
 from openpyxl import load_workbook
 from openpyxl.styles import Alignment
-
+import sys
 # ================= 配置路径 =================
 EXCEL_PATH = r"G:\data\TEST.xlsx"
 LOG_ROOT_DIR = r"G:\data\tp1x"
